@@ -1,0 +1,55 @@
+# Dependencias
+node_modules/
+package-lock.json
+yarn.lock
+
+# Drivers y binarios
+drivers/
+chromedriver
+chromedriver.exe
+*.exe
+geckodriver
+
+# Logs
+npm-debug.log*
+logs/
+*.log
+
+# Cache
+.cache/
+.npm
+.eslintcache
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Archivos de prueba
+screenshots/
+reports/
+test-results/
+*.png
+*.jpg
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos compilados
+dist/
+build/
+out/
+
+# IDE
+*.swp
+*.swo
+*~
+.vimrc
+
+# Temporal
+tmp/
+temp/
+.tmp/

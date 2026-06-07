@@ -1,0 +1,21 @@
+{
+    "name": "selenium-automation-tests",
+    "version": "1.0.0",
+    "description": "Pruebas E2E automatizadas con Selenium WebDriver y JavaScript",
+    "type": "module",
+    "scripts": {
+        "test": "mocha test/*.test.js",
+        "test:wikipedia": "mocha test/wikipediaSearch.test.js",
+        "test:demoblaze": "mocha test/demoblazeTest.test.js",
+        "clean": "if exist screenshots rmdir /s /q screenshots"
+    },
+    "keywords": ["selenium", "webdriver", "automation", "e2e-testing"],
+    "license": "MIT",
+    "dependencies": {
+        "selenium-webdriver": "^4.44.0"
+    },
+    "devDependencies": {
+        "chromedriver": "^148.0.4",
+        "mocha": "^11.7.6"
+    }
+}
